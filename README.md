@@ -6,7 +6,7 @@ A credential proves identity. A sensor proves presence. A model proves calculati
 
 ## What I build
 
-**Black Box Arena** measures how authorised people break security controls under pressure, before an attacker finds out. Twenty synthetic personas, five pressure groups, switchable controls, GDPR Articles 5, 25, 32 and 35 as executable guardrails, heatmap output. Reproducible seeds, paired comparison, no customer data.
+**Override Arena** measures how authorised people break security controls under pressure, before an attacker finds out. Twenty synthetic personas, five pressure groups, switchable controls, GDPR Articles 5, 25, 32 and 35 as executable guardrails, heatmap output. Reproducible seeds, paired comparison, no customer data.
 
 ## Focus
 
